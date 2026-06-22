@@ -1,0 +1,14 @@
+streamlit>=1.35.0
+pdfplumber>=0.11.0
+sentence-transformers>=3.0.0
+torch
+torchvision
+faiss-cpu
+google-generativeai
+langchain-core
+langchain-community
+langchain-text-splitters
+pandas>=2.0.0
+numpy
+scikit-learn
+pillow
